@@ -1,0 +1,47 @@
+{
+  "name": "clawsync",
+  "version": "0.1.0",
+  "description": "Memory transfer and merge tool for WorkBuddy (OpenClaw) AI instances",
+  "bin": {
+    "clawsync": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "lint": "eslint src --ext .ts"
+  },
+  "keywords": [
+    "workbuddy",
+    "openclaw",
+    "ai-memory",
+    "cli",
+    "memory-transfer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "diff": "^7.0.0",
+    "extract-zip": "^2.0.1",
+    "glob": "^11.0.0",
+    "inquirer": "^10.1.0",
+    "ora": "^8.1.0",
+    "unzipper": "^0.12.3"
+  },
+  "devDependencies": {
+    "@types/archiver": "^6.0.3",
+    "@types/diff": "^5.2.1",
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^22.0.0",
+    "@types/unzipper": "^0.10.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
